@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    color: #222;
+    text-align: center;
+    margin: 30px;
+}
+
+h1 {
+    color: #1f4e79;
+}
+
+h2 {
+    color: #2d6a9f;
+}
+
+img {
+    border-radius: 50%;
+    border: 3px solid #1f4e79;
+}
+
+p {
+    font-size: 17px;
+}
+
+a {
+    color: #1f4e79;
+    text-decoration: none;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+}
+
+th {
+    background-color: #1f4e79;
+    color: white;
+}
