@@ -1,0 +1,337 @@
+
+/* ============================= */
+/* PENGATURAN DASAR HALAMAN      */
+/* ============================= */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+
+    /* Background foto */
+    background-image: url("img/1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #f4f6f8;
+    min-height: 100vh;
+}
+
+
+/* ============================= */
+/* JUDUL HALAMAN                 */
+/* ============================= */
+
+h1 {
+    color: #1f3b64;
+}
+
+h2 {
+    color: #333;
+}
+
+
+/* ============================= */
+/* CONTAINER FORM                */
+/* ============================= */
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 8px;
+}
+
+
+/* ============================= */
+/* LABEL FORM                    */
+/* ============================= */
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+
+/* ============================= */
+/* INPUT DAN SELECT              */
+/* ============================= */
+
+input,
+select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+/* ============================= */
+/* TOMBOL UMUM                   */
+/* ============================= */
+
+button,
+.kembali {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+
+/* Tombol utama */
+
+button {
+    background: #0d6efd;
+}
+
+
+/* Tombol navigasi */
+
+nav button {
+    background: #1f3b64;
+    margin: 5px;
+}
+
+
+/* ============================= */
+/* TOMBOL TAMBAH DAN SIMPAN      */
+/* ============================= */
+
+.btn-tambah,
+.btn-simpan {
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 5px;
+    background: rgba(31, 59, 100, 0.95);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.btn-tambah:hover,
+.btn-simpan:hover {
+    background: #0ddc75;
+    color: white;
+}
+
+
+/* ============================= */
+/* TOMBOL EDIT                   */
+/* ============================= */
+
+.btn-edit {
+    display: inline-block;
+    padding: 7px 12px;
+    background: #0d6efd;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-edit:hover {
+    background: #0b5ed7;
+}
+
+
+/* ============================= */
+/* TOMBOL HAPUS                  */
+/* ============================= */
+
+.btn-hapus {
+    display: inline-block;
+    padding: 7px 12px;
+    margin-top: 0;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-hapus:hover {
+    background: #bb2d3b;
+}
+
+
+/* ============================= */
+/* TOMBOL KEMBALI                */
+/* ============================= */
+
+.kembali {
+    background: #6c757d;
+}
+
+.kembali:hover {
+    background: #565e64;
+}
+
+
+/* ============================= */
+/* BAGIAN HALAMAN                */
+/* ============================= */
+
+section {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.90);
+    border-radius: 8px;
+}
+
+section.active {
+    display: block;
+}
+
+
+/* ============================= */
+/* TABEL DATA ARMADA             */
+/* ============================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+
+    /* Background tabel transparan */
+    background: rgba(255, 255, 255, 0.20);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+/* Judul kolom tabel */
+
+th {
+    background: rgba(31, 59, 100, 0.95);
+    color: white;
+}
+
+
+/* Isi tabel */
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    text-align: left;
+}
+
+
+/* Baris tabel */
+
+td {
+    background: rgba(255, 255, 255, 0.25);
+    color: #111;
+}
+
+
+/* Efek hover tabel */
+
+tbody tr:hover td {
+    background: rgba(255, 255, 255, 0.55);
+}
+
+
+/* ============================= */
+/* FORM ARMADA                   */
+/* ============================= */
+
+#formArmada {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.90);
+    border-radius: 8px;
+}
+
+
+/* =========================
+   HALAMAN LOGIN
+========================= */
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h1 {
+    color: #1f3b64;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #777777;
+    margin-bottom: 25px;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-login:hover {
+    background: #0b5ed7;
+}
+
+.alert-success {
+    padding: 10px;
+    margin-bottom: 15px;
+    background: #d1e7dd;
+    color: #0f5132;
+    border-radius: 6px;
+}
+
+.alert-danger {
+    padding: 10px;
+    margin-bottom: 15px;
+    background: #f8d7da;
+    color: #842029;
+    border-radius: 6px;
+}
